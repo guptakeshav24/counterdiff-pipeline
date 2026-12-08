@@ -1,0 +1,53 @@
+#data download
+pyarrow 
+fastparquet
+
+# Core data handling
+pandas
+numpy
+pyyaml
+Pillow
+
+# scripts/preprocess_and_eda.py (pandas.DataFrame.to_markdown)
+tabulate
+
+# Pixel-level metrics (metrics/pixel.py) — implemented
+torch
+scikit-image
+lpips
+
+# Embedding-based metric and checkers (metrics/embedding.py, checkers/_zero_shot.py) — implemented
+open_clip_torch
+
+# Object detection for the existence/location/replacement checkers and the
+# detector-grounded metric (checkers/_detection.py, metrics/detector.py) — implemented
+transformers
+
+# Noun-phrase extraction (checkers/_detection.py extract_subject,
+# _noun_phrases, generate_vocabulary) — replaces the hand-maintained
+# stop-word-list heuristic, which needed a new word added every time a new
+# instruction phrasing broke it (e.g. "next", "towards", "opposite" all
+# slipped through and produced garbled search terms like "banana next").
+# The model (en_core_web_sm) is pinned to the wheel spaCy itself publishes
+# for its GitHub releases, rather than relying on a separate
+# `python -m spacy download` step after pip install -- that command does
+# the same pip install under the hood, this just lets requirements.txt
+# express it directly. Bump the version tag in the URL if spacy's own
+# version above moves far enough that this model release stops loading.
+spacy==3.8.18
+en_core_web_sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl
+
+# The actual image editor (editing_model/instruct_pix2pix.py) — implemented
+diffusers
+accelerate
+
+# OpenAI calls: the VLM judge metric, the instruction writer, and the VQA
+# question generator/validator (llm/_openai_client.py and everything that
+# uses it) — implemented, but needs OPENAI_API_KEY set to actually run.
+openai
+
+# scripts/visualize_report.py
+matplotlib
+
+# Testing
+pytest

@@ -1,0 +1,7 @@
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+cache_dir = "build/pytest_cache"
+
+[tool.mypy]
+cache_dir = "build/mypy_cache"

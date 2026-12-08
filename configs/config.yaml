@@ -1,0 +1,40 @@
+# table_path points at compbench_train_filtered.csv, not the raw
+# compbench_train.csv -- scripts/preprocess_and_eda.py already produces
+# this with the exact columns compbench_loader.py expects (row_id,
+# input_image, edited_image, task, instruction, caption, mask), masks
+# already backfilled (the actual PNG files are saved to image_root as a
+# side effect of generating them, regardless of which CSV records the
+# path) and already filtered to the 5 mapped properties. So running
+# preprocess_and_eda.py once is enough; there's no need to also run
+# generate_missing_masks.py separately against compbench_train.csv.
+dataset:
+  table_path: /sensei-fs-3/users/kegupta/counterdiff-pipeline/compbench/compbench_train_filtered.csv
+  image_root: /sensei-fs-3/users/kegupta/counterdiff-pipeline/compbench/compbench_images
+
+# build/ lives under a directory named for whatever editing_model.model is
+# set to below ({model} is substituted automatically by _load_config), not
+# directly under the base path, so running a second model later (e.g. for
+# the single-editing-model-confound check) writes to its own directory
+# instead of overwriting this one, and changing the model only needs the
+# one edit below rather than every path in this file. Every generated path
+# below (outputs, logs, per-shard configs) lives under here.
+build_dir: /sensei-fs-3/users/kegupta/counterdiff-pipeline/{model}/build
+
+output:
+  filtered_rows_path: /sensei-fs-3/users/kegupta/counterdiff-pipeline/{model}/build/outputs/filtered_rows.pkl
+  pairs_path: /sensei-fs-3/users/kegupta/counterdiff-pipeline/{model}/build/outputs/pairs.pkl
+  scored_pairs_path: /sensei-fs-3/users/kegupta/counterdiff-pipeline/{model}/build/outputs/scored_pairs.pkl
+  calibrated_thresholds_path: /sensei-fs-3/users/kegupta/counterdiff-pipeline/{model}/build/outputs/calibrated_thresholds.yaml
+  labeled_pairs_path: /sensei-fs-3/users/kegupta/counterdiff-pipeline/{model}/build/outputs/labeled_pairs.pkl
+  small_region_labeled_pairs_path: /sensei-fs-3/users/kegupta/counterdiff-pipeline/{model}/build/outputs/small_region_labeled_pairs.pkl
+  binarize_skips_path: /sensei-fs-3/users/kegupta/counterdiff-pipeline/{model}/build/outputs/binarize_skips.yaml
+
+small_region_threshold: 0.05
+
+editing_model:
+  # or: qwen_image_edit_2509 / qwen_image_edit_2511 (both need a CUDA GPU + ~58GB disk)
+  model: qwen_image_edit_2511
+  output_dir: /sensei-fs-3/users/kegupta/counterdiff-pipeline/{model}/build/outputs/generated_edits
+
+# See configs/default.yaml for what this calibrates and why.
+threshold_calibration_percentile: 5.0

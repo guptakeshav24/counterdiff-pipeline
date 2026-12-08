@@ -1,0 +1,34 @@
+dataset:
+  table_path: data/compbench_train.csv
+  image_root: data/compbench_images
+
+# Replace {model} in each path with editing_model.model to keep runs separate.
+# build_dir controls logs and shard configs, not the output paths below.
+# To move a run, also update output paths and editing_model.output_dir.
+build_dir: build/{model}
+
+output:
+  filtered_rows_path: build/{model}/outputs/filtered_rows.pkl
+  pairs_path: build/{model}/outputs/pairs.pkl
+  scored_pairs_path: build/{model}/outputs/scored_pairs.pkl
+  calibrated_thresholds_path: build/{model}/outputs/calibrated_thresholds.yaml
+  labeled_pairs_path: build/{model}/outputs/labeled_pairs.pkl
+  small_region_labeled_pairs_path: build/{model}/outputs/small_region_labeled_pairs.pkl
+  binarize_skips_path: build/{model}/outputs/binarize_skips.yaml
+
+small_region_threshold: 0.05
+
+editing_model:
+  # or: qwen_image_edit_2509 / qwen_image_edit_2511 (both need a CUDA GPU + ~58GB disk)
+  model: instruct_pix2pix
+  output_dir: build/{model}/outputs/generated_edits
+
+# Every metric's binarization threshold is calibrated from its own score
+# distribution on checker-confirmed-preserved pairs (see
+# evaluation/calibration.py), not hand-picked. This is the percentile used
+# for that calibration: the threshold is set at the point past which only
+# this percent of genuinely-preserved pairs ever score, following the same
+# percentile-based approach ADIEE (Chen et al., 2025) uses for its own
+# CLIP-I/DINO-I anomaly cutoff. Run `calibrate-thresholds` after
+# `run-metrics` to (re)generate calibrated_thresholds_path from this.
+threshold_calibration_percentile: 5.0

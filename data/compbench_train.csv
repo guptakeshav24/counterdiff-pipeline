@@ -1,0 +1,61 @@
+row_id,input_image,edited_image,task,instruction,caption,mask
+001ca3cb_0_00003_png,001ca3cb_0_00003_png__input.png,001ca3cb_0_00003_png__edited.png,add,add a gray fish on the leftmost with its head downward,a gray fish,001ca3cb_0_00003_png__mask.png
+001ca3cb_0_00005_png,001ca3cb_0_00005_png__input.png,001ca3cb_0_00005_png__edited.png,add,add a gray fish swimming to the right below the red fish,a gray fish,001ca3cb_0_00005_png__mask.png
+001ca3cb_0_00025_png,001ca3cb_0_00025_png__input.png,001ca3cb_0_00025_png__edited.png,add,add a silver-gray fish with its head down on the left,a silver-gray fish,001ca3cb_0_00025_png__mask.png
+001ca3cb_0_00027_png,001ca3cb_0_00027_png__input.png,001ca3cb_0_00027_png__edited.png,add,add a pink and white fish on the leftmost heading to the lower right,a pink and white fish,001ca3cb_0_00027_png__mask.png
+02221fb0_1_00001_png,02221fb0_1_00001_png__input.png,02221fb0_1_00001_png__edited.png,add,add a man wearing black clothes and black pants walking to the left far from the left side of the pillar,a man in black,02221fb0_1_00001_png__mask.png
+02221fb0_1_00003_png,02221fb0_1_00003_png__input.png,02221fb0_1_00003_png__edited.png,add,add a black person walking to the left on the left side of the frontmost pillar,a black person,02221fb0_1_00003_png__mask.png
+02221fb0_1_00014_png,02221fb0_1_00014_png__input.png,02221fb0_1_00014_png__edited.png,add,add a person in black on the left side of the pillar,a person in black,02221fb0_1_00014_png__mask.png
+02221fb0_1_00023_png,02221fb0_1_00023_png__input.png,02221fb0_1_00023_png__edited.png,add,add a black person walking to the left on the left side of the frontmost pillar,a black person,02221fb0_1_00023_png__mask.png
+02221fb0_1_00038_png,02221fb0_1_00038_png__input.png,02221fb0_1_00038_png__edited.png,add,add a black-clothed man walking to the left on the upper left of the car,a black-clothed man,02221fb0_1_00038_png__mask.png
+02b72b8d_0_00066_png,02b72b8d_0_00066_png__input.png,02b72b8d_0_00066_png__edited.png,add,add a white fish on the rightmost side facing left,a white fish,02b72b8d_0_00066_png__mask.png
+001ca3cb_0_00002_png,001ca3cb_0_00002_png__input.png,001ca3cb_0_00002_png__edited.png,remove,remove the fish,green fish tank wall,001ca3cb_0_00002_png__mask.png
+001ca3cb_0_00004_png,001ca3cb_0_00004_png__input.png,001ca3cb_0_00004_png__edited.png,remove,remove the fish at the bottom,transparent fish tank wall,001ca3cb_0_00004_png__mask.png
+001ca3cb_0_00006_png,001ca3cb_0_00006_png__input.png,001ca3cb_0_00006_png__edited.png,remove,remove the fish below,transparent fish tank wall,001ca3cb_0_00006_png__mask.png
+001ca3cb_0_00026_png,001ca3cb_0_00026_png__input.png,001ca3cb_0_00026_png__edited.png,remove,remove the leftmost fish,transparent fish tank wall,001ca3cb_0_00026_png__mask.png
+001ca3cb_0_00033_png,001ca3cb_0_00033_png__input.png,001ca3cb_0_00033_png__edited.png,remove,remove the leftmost fish,transparent fish tank wall,001ca3cb_0_00033_png__mask.png
+02221fb0_1_00000_png,02221fb0_1_00000_png__input.png,02221fb0_1_00000_png__edited.png,remove,remove the person,grassland,02221fb0_1_00000_png__mask.png
+02221fb0_1_00002_png,02221fb0_1_00002_png__input.png,02221fb0_1_00002_png__edited.png,remove,remove the person,ground,02221fb0_1_00002_png__mask.png
+02221fb0_1_00005_png,02221fb0_1_00005_png__input.png,02221fb0_1_00005_png__edited.png,remove,remove the person,ground,02221fb0_1_00005_png__mask.png
+02221fb0_1_00022_png,02221fb0_1_00022_png__input.png,02221fb0_1_00022_png__edited.png,remove,remove the person,ground,02221fb0_1_00022_png__mask.png
+02221fb0_1_00037_png,02221fb0_1_00037_png__input.png,02221fb0_1_00037_png__edited.png,remove,remove the person,ground,02221fb0_1_00037_png__mask.png
+001ca3cb_0_00010_png,001ca3cb_0_00010_png__input.png,001ca3cb_0_00010_png__edited.png,replace,replace the fish on the right with a black camera long lens,a black camera long lens and green fish tank wall,001ca3cb_0_00010_png__mask.png
+02221fb0_0_00015_png,02221fb0_0_00015_png__input.png,02221fb0_0_00015_png__edited.png,replace,replace the grey car with a black car,a black car,02221fb0_0_00015_png__mask.png
+02221fb0_0_00016_png,02221fb0_0_00016_png__input.png,02221fb0_0_00016_png__edited.png,replace,replace the white car with a black car,a black car,02221fb0_0_00016_png__mask.png
+02221fb0_0_00017_png,02221fb0_0_00017_png__input.png,02221fb0_0_00017_png__edited.png,replace,replace the grey car with a black car moving to the right,a black car,02221fb0_0_00017_png__mask.png
+02221fb0_0_00019_png,02221fb0_0_00019_png__input.png,02221fb0_0_00019_png__edited.png,replace,replace the silver car with a black car,a black car,02221fb0_0_00019_png__mask.png
+02221fb0_0_00020_png,02221fb0_0_00020_png__input.png,02221fb0_0_00020_png__edited.png,replace,replace the white car with a black car,a black car,02221fb0_0_00020_png__mask.png
+02221fb0_0_00041_png,02221fb0_0_00041_png__input.png,02221fb0_0_00041_png__edited.png,replace,replace the white car with a black car,a black car and the ground,02221fb0_0_00041_png__mask.png
+02221fb0_0_00043_png,02221fb0_0_00043_png__input.png,02221fb0_0_00043_png__edited.png,replace,replace the silver car with a black car,a black car,02221fb0_0_00043_png__mask.png
+02221fb0_0_00074_png,02221fb0_0_00074_png__input.png,02221fb0_0_00074_png__edited.png,replace,replace the car with a greenbelt,the ground and a greenbelt,02221fb0_0_00074_png__mask.png
+03e5f069_1_00000_png,03e5f069_1_00000_png__input.png,03e5f069_1_00000_png__edited.png,replace,replace the person on the right with a person in white,a person in white,03e5f069_1_00000_png__mask.png
+00000_png,00000_png__input.png,00000_png__edited.png,action,let the elephant take a step to the right,,00000_png__mask_generated.png
+00001_png,00001_png__input.png,00001_png__edited.png,action,Let the herd of elephants move forward a little,,00001_png__mask_generated.png
+00002_png,00002_png__input.png,00002_png__edited.png,action,make the cat in from jump,,00002_png__mask_generated.png
+00003_png,00003_png__input.png,00003_png__edited.png,action,let the cat in front look back and put down its tail,,00003_png__mask_generated.png
+00004_png,00004_png__input.png,00004_png__edited.png,action,have the person with umbrella walk away,,00004_png__mask_generated.png
+00005_png,00005_png__input.png,00005_png__edited.png,action,put the man's right arm down,,00005_png__mask_generated.png
+00006_png,00006_png__input.png,00006_png__edited.png,action,have the man bend down,,00006_png__mask_generated.png
+00007_png,00007_png__input.png,00007_png__edited.png,action,make the hind leg of the brown cat step on the air conditioning,,
+00008_png,00008_png__input.png,00008_png__edited.png,action,let the speedboat backward crash on the speedboat ahead,,00008_png__mask_generated.png
+00009_png,00009_png__input.png,00009_png__edited.png,action,Have the boat behind leap over the one in front,,00009_png__mask_generated.png
+00000_png_40,00000_png_40__input.png,00000_png_40__edited.png,location,make two fish a little lower,,
+00001_png_41,00001_png_41__input.png,00001_png_41__edited.png,location,make the two cars running on the road a little closer,,00001_png_41__mask_generated.png
+00002_png_42,00002_png_42__input.png,00002_png_42__edited.png,location,move the cars to the right a little,,00002_png_42__mask_generated.png
+00003_png_43,00003_png_43__input.png,00003_png_43__edited.png,location,move the cars to the right a little,,00003_png_43__mask_generated.png
+00004_png_44,00004_png_44__input.png,00004_png_44__edited.png,location,make the man pushing the bicycle closer to another bicycle a little,,00004_png_44__mask_generated.png
+00005_png_45,00005_png_45__input.png,00005_png_45__edited.png,location,let the speedboat backward catch the speedboat ahead,,00005_png_45__mask_generated.png
+00006_png_46,00006_png_46__input.png,00006_png_46__edited.png,location,move the car to the left a little,,00006_png_46__mask_generated.png
+00007_png_47,00007_png_47__input.png,00007_png_47__edited.png,location,move the bus to the right a little,,00007_png_47__mask_generated.png
+00008_png_48,00008_png_48__input.png,00008_png_48__edited.png,location,move the e-bike on the left to the middle,,00008_png_48__mask_generated.png
+00009_png_49,00009_png_49__input.png,00009_png_49__edited.png,location,move the e-bike in front to the right,,00009_png_49__mask_generated.png
+00000_png_50,00000_png_50__input.png,00000_png_50__edited.png,view,shift the view to the left,,00000_png_50__mask_fullframe.png
+00001_png_51,00001_png_51__input.png,00001_png_51__edited.png,view,shift the view to the left a little,,00001_png_51__mask_fullframe.png
+00002_png_52,00002_png_52__input.png,00002_png_52__edited.png,view,shift the view forward,,00002_png_52__mask_fullframe.png
+00003_png_53,00003_png_53__input.png,00003_png_53__edited.png,view,shift the view forward,,00003_png_53__mask_fullframe.png
+00004_png_54,00004_png_54__input.png,00004_png_54__edited.png,view,shift the view to the left until the two riders on the right no longer be seen,,00004_png_54__mask_fullframe.png
+00005_png_55,00005_png_55__input.png,00005_png_55__edited.png,view,shift the view to the left until the two riders on the right no longer be seen,,00005_png_55__mask_fullframe.png
+00006_png_56,00006_png_56__input.png,00006_png_56__edited.png,view,shift the view to the left until two planes behind move to the right,,00006_png_56__mask_fullframe.png
+00007_png_57,00007_png_57__input.png,00007_png_57__edited.png,view,shift the view to the left until both sides of the bird are visible,,00007_png_57__mask_fullframe.png
+00008_png_58,00008_png_58__input.png,00008_png_58__edited.png,view,shift the view to the right until both eyes of the owl are visible,,00008_png_58__mask_fullframe.png
+00009_png_59,00009_png_59__input.png,00009_png_59__edited.png,view,shift the view downward,,00009_png_59__mask_fullframe.png
