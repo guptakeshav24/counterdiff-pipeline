@@ -20,7 +20,7 @@ small_region_threshold: 0.05
 
 editing_model:
   # or: qwen_image_edit_2509 / qwen_image_edit_2511 (both need a CUDA GPU + ~58GB disk)
-  model: instruct_pix2pix
+  model: qwen_image_edit_2511
   output_dir: build/{model}/outputs/generated_edits
 
 # Every metric's binarization threshold is calibrated from its own score

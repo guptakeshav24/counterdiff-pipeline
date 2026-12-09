@@ -4,3 +4,4 @@ build/
 data/_raw_parquet/
 *.pyc
 .pycache/
+configs/config.yaml
