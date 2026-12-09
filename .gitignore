@@ -7,5 +7,6 @@ data/_raw_parquet/
 data_full/
 *.pyc
 *.out
+__pycache__/
 .pycache/
 configs/config.yaml
