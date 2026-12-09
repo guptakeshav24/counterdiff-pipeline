@@ -1,7 +1,11 @@
 build/
+build_test/
 .venv/
 .idea/
+.DS_Store
 data/_raw_parquet/
+data_full/
 *.pyc
+*.out
 .pycache/
 configs/config.yaml
